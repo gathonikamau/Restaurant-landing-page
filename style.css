@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#hero {
+  background-image: url("https://www.restroworks.com/blog/wp-content/uploads/2025/05/Fusion-Presentation-Styles.webp");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 80vh;
+}
+
+div#intro {
+  position: absolute;
+  color: white;
+  left: 400px;
+}
+
+#intro h1,
+#intro h2 {
+  padding-top: 50px;
+  font-weight: bold;
+}
+
+.btn button {
+  border-style: none;
+  padding: 15px;
+  border-radius: 25px;
+  background-color: white;
+  margin-top: 40px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+button:hover {
+  color: green;
+}
+
+#menu {
+  padding: 30px;
+}
+
+#menu .col h2,
+#menu .col h3 {
+  font-size: 0.8rem;
+}
+
+#menu .col h2 {
+  font-weight: bold;
+}
+
+#menu .col img {
+  width: 100px;
+}
+
+#restaurant img {
+  width: 100%;
+  height: auto;
+}
+
+#About {
+  background-color: #3f2a35;
+  color: white;
+}
+
+#contact {
+  /* border: 1px solid red; */
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+form {
+  width: 500px;
+}
+
+.btn-primary {
+  margin-top: 15px;
+  background-color: white;
+  color: black;
+  border-color: black;
+}
+
+.btn-primary:hover {
+  color: white;
+  background-color: green;
+}
+
+footer {
+  margin-top: 30px;
+  background-color: #3f2a35;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 20vh;
+}
+
+footer .footdetails p:first-child {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: green;
+}
+
+footer .icon a img {
+  height: 20px;
+  width: 20px;
+  margin-inline: 10px;
+}
